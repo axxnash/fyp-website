@@ -7,7 +7,7 @@ On Windows, run `npm.cmd run dev` to preview at http://localhost:4173. Run `npm.
 - `src/styles.css`: responsive design.
 - `src/theme.css`: forest-green theme, stronger contrast and UPM logo styling.
 - `src/artwork.mjs`: detailed SVG project illustrations that remain sharp at any display density.
-- `src/app.js`: navigation and accessible project brief dialogs.
+- `src/app.js`: responsive navigation and matching project section sizes.
 - `scripts/build.mjs`: shared project layout and static page generation.
 - `dist/`: completed static site and supplied assets.
 
